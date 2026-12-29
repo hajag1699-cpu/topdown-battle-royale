@@ -21,7 +21,7 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
 
-      - run: flutter create . --org com.yourname.battleroyale
+      - run: flutter create . --project-name topdown_battle_royale --org com.yourname.battleroyale
       - run: flutter pub get
       - run: flutter build apk --release
       - run: flutter build appbundle --release
